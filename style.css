@@ -19,16 +19,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .hphone:hover{background:var(--navy2)}
 .burger{display:none;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
 .burger span{display:block;height:3px;background:var(--navy);margin:5px 0}
-.drawer{display:none;background:#fff;border-bottom:3px solid var(--navy);padding:8px 20px 16px}
+.drawer{background:#fff;border-bottom:0 solid var(--navy);padding:0 20px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .34s ease,padding .34s ease,border-bottom-width .34s ease,visibility 0s linear .34s}
+.drawer.open{max-height:720px;visibility:visible;padding:8px 20px 16px;border-bottom-width:3px;transition:max-height .34s ease,padding .34s ease,border-bottom-width .34s ease}
 .drawer nav{display:flex;flex-direction:column}
 .drawer a{color:var(--navy);text-decoration:none;font-weight:600;text-transform:uppercase;font-size:16px;padding:13px 4px;border-bottom:1px solid var(--line);min-height:44px}
 .drawer-wa{display:block;margin-top:12px;background:var(--navy);color:#fff!important;text-align:center;border-radius:6px;padding:14px 4px!important;border:0!important}
 .hero{border-bottom:3px solid var(--navy);overflow:hidden}
-.hero-in{max-width:1240px;margin:0 auto;padding:34px 20px 0;display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:end}
+.hero-in{max-width:1240px;margin:0 auto;padding:34px 20px 0;display:grid;grid-template-columns:.94fr 1.06fr;gap:30px;align-items:end}
 .hero-img img{width:100%;height:auto;display:block;animation:d2Slide .7s ease both}
 @keyframes d2Slide{from{transform:translateX(-30px)}to{transform:translateX(0)}}
 .hero-txt{padding-bottom:52px}
-.hero-txt h1{font-weight:900;font-size:clamp(34px,4.0vw,48px);line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
+.hero-txt h1{font-weight:900;font-size:clamp(28px,2.9vw,38px);line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
 .hero-txt p{font-size:19px;color:#2b3442;margin:18px 0 26px;max-width:46ch}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .btn-solid{background:var(--navy);color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.03em;padding:15px 26px;border-radius:5px;display:inline-block;min-height:50px}
@@ -48,7 +49,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .cat-title{font-weight:900;text-transform:uppercase;color:var(--navy);text-align:center;font-size:clamp(32px,4.6vw,50px)}
 .cat-sub{text-align:center;color:#2b3442;font-size:18px;margin:10px auto 36px;max-width:62ch}
 .catgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.catcard{border:2.5px solid var(--navy);border-radius:10px;padding:18px;display:grid;grid-template-columns:42% 58%;gap:16px;background:#fff}
+.catcard{border:2.5px solid var(--navy);border-radius:10px;padding:18px;display:grid;grid-template-columns:42% 58%;gap:16px;background:#fff;text-decoration:none;color:inherit}
 .catcard img{width:100%;height:100%;min-height:210px;object-fit:cover;border-radius:4px}
 .cc-txt h3{font-weight:800;text-transform:uppercase;color:var(--navy);font-size:23px;margin-bottom:8px}
 .cc-h{font-weight:800;text-transform:uppercase;font-size:14px;letter-spacing:.05em;margin-top:10px}
@@ -94,10 +95,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .tstep p{color:#2b3442}
 .faq-h{font-weight:800;text-transform:uppercase;color:var(--navy);font-size:24px;margin-bottom:14px}
 .faq details{margin-bottom:10px}
-.faq summary{background:var(--navy);color:#fff;font-weight:700;padding:14px 16px;border-radius:5px;cursor:pointer;list-style:none;min-height:48px}
+.faq summary{background:var(--navy);color:#fff;font-weight:700;padding:14px 46px 14px 16px;border-radius:5px;cursor:pointer;list-style:none;min-height:48px;position:relative}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:800;color:#fff;line-height:1}
+.faq details[open ] summary::after{content:"−"}
 .faq summary::-webkit-details-marker{display:none}
 .faq .faq-body p{padding:12px 4px 4px;color:#2b3442}
 .quoteform{border:2.5px solid var(--navy);border-radius:10px;padding:28px;background:#fff}
+.fnote{font-size:14.5px;color:var(--grey);margin:0 0 12px}
 .quoteform h3{font-weight:900;text-transform:uppercase;color:var(--navy);text-align:center;font-size:30px;margin-bottom:22px}
 .quoteform input,.quoteform select,.quoteform textarea{width:100%;border:2px solid #9db1cc;border-radius:6px;padding:13px;font:inherit;font-size:16px;margin-bottom:14px;color:var(--ink);min-height:48px;background:#fff}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -113,6 +117,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .contact{padding:60px 0}
 .contact-p{font-size:18.5px;max-width:60ch;margin-bottom:24px}
 .footer{background:var(--navy);color:#fff;padding:22px 0}
+.fnav{display:flex;gap:18px;flex-wrap:wrap}
+.fnav a{color:#fff;text-decoration:none;font-weight:600;text-transform:uppercase;font-size:15px;padding:8px 0}
 .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .credit{font-weight:700}
 [data-anim]{transition:transform .55s ease}
@@ -123,7 +129,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .catgrid{grid-template-columns:repeat(2,1fr)}
  .dnav{display:none}
  .burger{display:block;margin-left:auto}
- .drawer.open{display:block}
  .hero-in{grid-template-columns:1fr;padding-top:22px}
  .hero-img img{height:auto}
  .hero-txt{padding-bottom:34px}
@@ -141,7 +146,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .sportrow{grid-template-columns:110px 1fr}
  .sportrow img{width:110px;height:92px}
  .sr-link{grid-column:2}
- .hphone{display:none}
- .brand img{width:62px;height:60px}
+ .hphone{font-size:12.5px;padding:10px 11px}
+ .hwrap{gap:12px}
+ .brand img{width:54px;height:52px}
  .hero-txt h1{font-size:34px}
+ .sizetable{min-width:0}
+ .sizetable th,.sizetable td{padding:9px 8px}
 }
