@@ -10,7 +10,7 @@ img{max-width:100%;display:block}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2f6fd0;outline-offset:2px}
 .header{background:#fff;border-bottom:3px solid var(--navy);position:sticky;top:0;z-index:60}
 .hwrap{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:24px;min-height:88px}
-.brand img{width:78px;height:75px;object-fit:cover;border-radius:50%}
+.brand img{width:96px;height:92px;object-fit:cover;border-radius:50%}
 .dnav{display:flex;gap:20px;flex:1;flex-wrap:wrap}
 .dnav a{color:var(--navy);text-decoration:none;font-weight:600;font-size:15.5px;letter-spacing:.04em;text-transform:uppercase;padding:10px 2px;border-bottom:3px solid transparent}
 .dnav a.act{color:#1663c7;border-bottom-color:#1663c7}
@@ -25,7 +25,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .drawer-wa{display:block;margin-top:12px;background:var(--navy);color:#fff!important;text-align:center;border-radius:6px;padding:14px 4px!important;border:0!important}
 .hero{border-bottom:3px solid var(--navy);overflow:hidden}
 .hero-in{max-width:1240px;margin:0 auto;padding:34px 20px 0;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:end}
-.hero-img img{width:100%;height:400px;object-fit:cover;object-position:top center;animation:d2Slide .7s ease both}
+.hero-img img{width:100%;height:auto;display:block;animation:d2Slide .7s ease both}
 @keyframes d2Slide{from{transform:translateX(-30px)}to{transform:translateX(0)}}
 .hero-txt{padding-bottom:52px}
 .hero-txt h1{font-weight:900;font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
@@ -125,7 +125,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .burger{display:block;margin-left:auto}
  .drawer.open{display:block}
  .hero-in{grid-template-columns:1fr;padding-top:22px}
- .hero-img img{height:300px}
+ .hero-img img{height:auto}
  .hero-txt{padding-bottom:34px}
  .sf-grid{grid-template-columns:1fr}
  .ord-grid{grid-template-columns:1fr}
