@@ -24,7 +24,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .drawer a{color:var(--navy);text-decoration:none;font-weight:600;text-transform:uppercase;font-size:16px;padding:13px 4px;border-bottom:1px solid var(--line);min-height:44px}
 .drawer-wa{display:block;margin-top:12px;background:var(--navy);color:#fff!important;text-align:center;border-radius:6px;padding:14px 4px!important;border:0!important}
 .hero{border-bottom:3px solid var(--navy);overflow:hidden}
-.hero-in{max-width:1240px;margin:0 auto;padding:34px 20px 0;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:end}
+.hero-in{max-width:1240px;margin:0 auto;padding:34px 20px 0;display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:end}
 .hero-img img{width:100%;height:auto;display:block;animation:d2Slide .7s ease both}
 @keyframes d2Slide{from{transform:translateX(-30px)}to{transform:translateX(0)}}
 .hero-txt{padding-bottom:52px}
