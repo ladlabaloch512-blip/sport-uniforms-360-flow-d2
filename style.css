@@ -164,3 +164,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .fnav a{display:inline-flex;align-items:center;min-height:44px}
  .hphone{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
 }
+
+/* Home extension (Snow's order): link-through rows under the pictured
+   hero and sports strip, plus a plain white section ground for the size
+   guide teaser (this design's other section grounds are the catalogue
+   white, the sportfeat grey and the about grey). */
+.hm-more{text-align:center;margin-top:34px}
+.hm-more.left{text-align:left;margin-top:18px}
+.hm-sec{padding:60px 0;background:#fff}
+.hm-gap{margin-left:12px}
+@media(max-width:640px){
+ .hm-gap{margin-left:0;margin-top:12px}
+}
